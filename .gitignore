@@ -69,3 +69,6 @@ Assets/Plugins
 # _Builds
 _Builds
 
+
+# Obsidian vault settings (editor-only, not game content)
+.obsidian/
